@@ -1,5 +1,5 @@
 window.STARTUP_RADAR_DATA = {
-  "lastUpdated": "2026-11-26T17:09:22.216Z",
+  "lastUpdated": "2026-11-29T15:44:52.492Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,161 @@ window.STARTUP_RADAR_DATA = {
     }
   ],
   "companies": [
+    {
+      "id": "zurich-based-eu-startups",
+      "name": "Zurich-based",
+      "logoText": "Z",
+      "tone": "teal",
+      "website": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "description": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-11-27",
+      "fundingAmount": "€9.48 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "korben-eu-startups",
+      "name": "Korben",
+      "logoText": "K",
+      "tone": "teal",
+      "website": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "description": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-11-27",
+      "fundingAmount": "€10.2 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/"
+        }
+      ]
+    },
+    {
+      "id": "lisbon-s-lampsy-health-eu-startups",
+      "name": "Lisbon’s Lampsy Health",
+      "logoText": "LL",
+      "tone": "coral",
+      "website": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+      "description": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep.",
+      "industry": "Consumer health",
+      "location": "Global / source pending",
+      "fundingDate": "2026-11-27",
+      "fundingAmount": "€1.1 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/"
+        }
+      ]
+    },
+    {
+      "id": "munich-based-starforge-eu-startups",
+      "name": "Munich-based Starforge",
+      "logoText": "MS",
+      "tone": "teal",
+      "website": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+      "description": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-11-26",
+      "fundingAmount": "€6.6 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/"
+        }
+      ]
+    },
+    {
+      "id": "synature-eu-startups",
+      "name": "Synature",
+      "logoText": "S",
+      "tone": "teal",
+      "website": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/",
+      "description": "Swiss startup Synature secures €5.48 million to turn animal sounds into actionable biodiversity data using AI.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-11-26",
+      "fundingAmount": "€5.48 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/"
+        }
+      ]
+    },
     {
       "id": "vegapay-yourstory",
       "name": "Vegapay",
@@ -2475,161 +2630,6 @@ window.STARTUP_RADAR_DATA = {
         {
           "label": "Tech.eu",
           "url": "https://tech.eu/2026/09/22/spott-secures-21m-series-a-to-expand-its-ai-platform-for-recruitment-agencies/"
-        }
-      ]
-    },
-    {
-      "id": "benford-tech-eu",
-      "name": "Benford",
-      "logoText": "B",
-      "tone": "teal",
-      "website": "https://tech.eu/2026/09/22/benford-raises-eur5m-to-rebuild-financial-audit-from-the-ground-up/",
-      "description": "Benford raises €5M to rebuild financial audit from the ground up.",
-      "industry": "Consumer fintech",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-22",
-      "fundingAmount": "€5M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/22/benford-raises-eur5m-to-rebuild-financial-audit-from-the-ground-up/"
-        }
-      ]
-    },
-    {
-      "id": "corridor-techcrunch",
-      "name": "Corridor",
-      "logoText": "C",
-      "tone": "coral",
-      "website": "https://techcrunch.com/2026/09/21/corridor-raises-25m-seed-to-build-a-health-benefits-brokerage-for-smbs/",
-      "description": "Corridor raises $25M seed to build a health benefits brokerage for SMBs.",
-      "industry": "Consumer health",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-21",
-      "fundingAmount": "$25M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/09/21/corridor-raises-25m-seed-to-build-a-health-benefits-brokerage-for-smbs/"
-        }
-      ]
-    },
-    {
-      "id": "london-s-metris-energy-eu-startups",
-      "name": "London’s Metris Energy",
-      "logoText": "LM",
-      "tone": "teal",
-      "website": "https://www.eu-startups.com/2026/09/londons-metris-energy-raises-e4-35-million-to-scale-ai-platform-for-managing-renewable-energy-assets/",
-      "description": "London’s Metris Energy raises €4.35 million to scale AI platform for managing renewable energy assets.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-21",
-      "fundingAmount": "€4.35 M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "EU-Startups",
-          "url": "https://www.eu-startups.com/2026/09/londons-metris-energy-raises-e4-35-million-to-scale-ai-platform-for-managing-renewable-energy-assets/"
-        }
-      ]
-    },
-    {
-      "id": "antwerp-based-tusk-ic-eu-startups",
-      "name": "Antwerp-based TUSK IC",
-      "logoText": "AT",
-      "tone": "teal",
-      "website": "https://www.eu-startups.com/2026/09/antwerp-based-tusk-ic-secures-e15-million-to-move-its-ka-band-satellite-chips-into-mass-production/",
-      "description": "Antwerp-based TUSK IC secures €15 million to move its Ka-band satellite chips into mass production.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-18",
-      "fundingAmount": "€15 M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "EU-Startups",
-          "url": "https://www.eu-startups.com/2026/09/antwerp-based-tusk-ic-secures-e15-million-to-move-its-ka-band-satellite-chips-into-mass-production/"
-        }
-      ]
-    },
-    {
-      "id": "apaii-yourstory",
-      "name": "APAII",
-      "logoText": "A",
-      "tone": "teal",
-      "website": "https://yourstory.com/2026/09/apaii-30-angel-funds-strengthen-early-stage-funding-for-startups",
-      "description": "APAII launched with 30+ angel funds to strengthen early-stage funding for startups.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-16",
-      "fundingAmount": "Amount not clear",
-      "round": "Angel",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "YourStory",
-          "url": "https://yourstory.com/2026/09/apaii-30-angel-funds-strengthen-early-stage-funding-for-startups"
         }
       ]
     }
