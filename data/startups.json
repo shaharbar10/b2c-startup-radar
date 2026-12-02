@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:44:52.492Z",
+  "lastUpdated": "2026-12-02T03:13:15.418Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,37 @@
     }
   ],
   "companies": [
+    {
+      "id": "ambak-inc42",
+      "name": "Ambak",
+      "logoText": "A",
+      "tone": "amber",
+      "website": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
+      "description": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities.",
+      "industry": "Consumer commerce",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-01",
+      "fundingAmount": "$15 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Inc42",
+          "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/"
+        }
+      ]
+    },
     {
       "id": "zurich-based-eu-startups",
       "name": "Zurich-based",
@@ -2599,37 +2630,6 @@
         {
           "label": "Tech.eu",
           "url": "https://tech.eu/2026/09/23/german-ai-startup-mika-raises-eur6m-to-simplify-accounting-and-tax-for-smes/"
-        }
-      ]
-    },
-    {
-      "id": "spott-tech-eu",
-      "name": "Spott",
-      "logoText": "S",
-      "tone": "teal",
-      "website": "https://tech.eu/2026/09/22/spott-secures-21m-series-a-to-expand-its-ai-platform-for-recruitment-agencies/",
-      "description": "Spott secures $21M Series A to expand its AI platform for recruitment agencies.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-22",
-      "fundingAmount": "$21M",
-      "round": "Series A",
-      "roundKey": "series-a",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/22/spott-secures-21m-series-a-to-expand-its-ai-platform-for-recruitment-agencies/"
         }
       ]
     }
