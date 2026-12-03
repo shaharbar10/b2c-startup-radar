@@ -1,5 +1,5 @@
 window.STARTUP_RADAR_DATA = {
-  "lastUpdated": "2026-12-02T03:13:15.418Z",
+  "lastUpdated": "2026-12-03T07:57:06.929Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,68 @@ window.STARTUP_RADAR_DATA = {
     }
   ],
   "companies": [
+    {
+      "id": "this-finnish-tech-funding-news",
+      "name": "This Finnish",
+      "logoText": "TF",
+      "tone": "coral",
+      "website": "https://techfundingnews.com/askel-healthcare-10m-series-a-knee-cartilage-implant/",
+      "description": "This Finnish female founder, who left the lab for a startup, raises €10M to repair knee cartilage.",
+      "industry": "Consumer health",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-03",
+      "fundingAmount": "€10M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Tech Funding News",
+          "url": "https://techfundingnews.com/askel-healthcare-10m-series-a-knee-cartilage-implant/"
+        }
+      ]
+    },
+    {
+      "id": "handypanda-yourstory",
+      "name": "HandyPanda",
+      "logoText": "H",
+      "tone": "amber",
+      "website": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund",
+      "description": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund.",
+      "industry": "Consumer commerce",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-02",
+      "fundingAmount": "Amount not clear",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "YourStory",
+          "url": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+        }
+      ]
+    },
     {
       "id": "ambak-inc42",
       "name": "Ambak",
@@ -2568,68 +2630,6 @@ window.STARTUP_RADAR_DATA = {
         {
           "label": "Tech.eu",
           "url": "https://tech.eu/2026/09/24/crux-analytics-raises-eur19m-to-help-banks-win-and-retain-small-business-customers/"
-        }
-      ]
-    },
-    {
-      "id": "berlin-based-eu-startups",
-      "name": "Berlin-based",
-      "logoText": "B",
-      "tone": "teal",
-      "website": "https://www.eu-startups.com/2026/09/berlin-based-mika-raises-e6-million-to-scale-its-ai-native-alternative-to-traditional-tax-firms/",
-      "description": "Berlin-based mika raises €6 million to scale its AI-native alternative to traditional tax firms.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-23",
-      "fundingAmount": "€6 M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "EU-Startups",
-          "url": "https://www.eu-startups.com/2026/09/berlin-based-mika-raises-e6-million-to-scale-its-ai-native-alternative-to-traditional-tax-firms/"
-        }
-      ]
-    },
-    {
-      "id": "mika-tech-eu",
-      "name": "Mika",
-      "logoText": "M",
-      "tone": "teal",
-      "website": "https://tech.eu/2026/09/23/german-ai-startup-mika-raises-eur6m-to-simplify-accounting-and-tax-for-smes/",
-      "description": "German AI startup mika raises €6M to simplify accounting and tax for SMEs.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-23",
-      "fundingAmount": "€6M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/23/german-ai-startup-mika-raises-eur6m-to-simplify-accounting-and-tax-for-smes/"
         }
       ]
     }
