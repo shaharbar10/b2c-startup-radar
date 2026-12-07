@@ -1,5 +1,5 @@
 window.STARTUP_RADAR_DATA = {
-  "lastUpdated": "2026-12-03T07:57:06.929Z",
+  "lastUpdated": "2026-12-07T19:59:32.587Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,37 @@ window.STARTUP_RADAR_DATA = {
     }
   ],
   "companies": [
+    {
+      "id": "sauce-vc-inc42",
+      "name": "Sauce VC",
+      "logoText": "SV",
+      "tone": "teal",
+      "website": "https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr/",
+      "description": "Sauce VC Closes Fourth Seed Fund At ₹660 Cr.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-07",
+      "fundingAmount": "Amount not clear",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Inc42",
+          "url": "https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr/"
+        }
+      ]
+    },
     {
       "id": "this-finnish-tech-funding-news",
       "name": "This Finnish",
@@ -2599,37 +2630,6 @@ window.STARTUP_RADAR_DATA = {
         {
           "label": "EU-Startups",
           "url": "https://www.eu-startups.com/2026/09/amsterdam-based-duqu-raises-e1-5-million-to-unlock-cash-tied-up-in-unpaid-invoices/"
-        }
-      ]
-    },
-    {
-      "id": "crux-analytics-tech-eu",
-      "name": "Crux Analytics",
-      "logoText": "CA",
-      "tone": "teal",
-      "website": "https://tech.eu/2026/09/24/crux-analytics-raises-eur19m-to-help-banks-win-and-retain-small-business-customers/",
-      "description": "Crux Analytics raises €1.9M to help banks win and retain small business customers.",
-      "industry": "Consumer fintech",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-24",
-      "fundingAmount": "€1.9M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/24/crux-analytics-raises-eur19m-to-help-banks-win-and-retain-small-business-customers/"
         }
       ]
     }
