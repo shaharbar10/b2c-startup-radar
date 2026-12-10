@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:27:18.924Z",
+  "lastUpdated": "2026-12-10T23:15:10.529Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,37 @@
     }
   ],
   "companies": [
+    {
+      "id": "is-designed-to-make-your-inbox-a-calmer-pl-techcrunch",
+      "name": "Is Designed To Make Your Inbox A Calmer Pl",
+      "logoText": "ID",
+      "tone": "teal",
+      "website": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "description": "Sunflower’s AI email app is designed to make your inbox a calmer place.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-10",
+      "fundingAmount": "Amount not clear",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+        }
+      ]
+    },
     {
       "id": "basil-yourstory",
       "name": "Basil",
@@ -2599,37 +2630,6 @@
         {
           "label": "Inc42",
           "url": "https://inc42.com/buzz/rio-health-raises-4-5-mn-to-scale-its-quick-pharmacy-network/"
-        }
-      ]
-    },
-    {
-      "id": "a-bit-in-crunchbase-news",
-      "name": "A Bit In",
-      "logoText": "AB",
-      "tone": "blue",
-      "website": "https://news.crunchbase.com/venture/2026-global-gaming-startup-funding-up-ai-meshy-decart/",
-      "description": "Gaming Startup Funding Levels Up A Bit In 2026.",
-      "industry": "Gaming",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-24",
-      "fundingAmount": "Amount not clear",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Crunchbase News",
-          "url": "https://news.crunchbase.com/venture/2026-global-gaming-startup-funding-up-ai-meshy-decart/"
         }
       ]
     }
