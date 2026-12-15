@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T22:00:18.891Z",
+  "lastUpdated": "2026-12-15T02:21:12.699Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,37 @@
     }
   ],
   "companies": [
+    {
+      "id": "freefly-inc42",
+      "name": "FreeFly",
+      "logoText": "F",
+      "tone": "coral",
+      "website": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+      "description": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly.",
+      "industry": "Consumer health",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-14",
+      "fundingAmount": "$2.2 M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Inc42",
+          "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/"
+        }
+      ]
+    },
     {
       "id": "cr-yourstory",
       "name": "Cr",
@@ -2599,37 +2630,6 @@
         {
           "label": "Tech.eu",
           "url": "https://tech.eu/2026/09/29/romanias-kyndred-raises-eur500k-from-early-game-ventures-to-build-ai-companions/"
-        }
-      ]
-    },
-    {
-      "id": "ipercept-tech-eu",
-      "name": "IPercept",
-      "logoText": "I",
-      "tone": "coral",
-      "website": "https://tech.eu/2026/09/29/swedish-machine-fitness-tracker-ipercept-raises-165m/",
-      "description": "Swedish machine fitness tracker IPercept raises $16.5M.",
-      "industry": "Consumer health",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-29",
-      "fundingAmount": "$16.5M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/29/swedish-machine-fitness-tracker-ipercept-raises-165m/"
         }
       ]
     }
