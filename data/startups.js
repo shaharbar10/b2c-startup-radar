@@ -1,5 +1,5 @@
 window.STARTUP_RADAR_DATA = {
-  "lastUpdated": "2026-12-15T02:21:12.699Z",
+  "lastUpdated": "2026-12-16T02:30:12.422Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,37 @@ window.STARTUP_RADAR_DATA = {
     }
   ],
   "companies": [
+    {
+      "id": "amorphous-tech-eu",
+      "name": "Amorphous",
+      "logoText": "A",
+      "tone": "coral",
+      "website": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/",
+      "description": "Amorphous raises $2.3M to analyse hospital patient data using AI.",
+      "industry": "Consumer health",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-15",
+      "fundingAmount": "$2.3M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Tech.eu",
+          "url": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/"
+        }
+      ]
+    },
     {
       "id": "freefly-inc42",
       "name": "FreeFly",
@@ -2599,37 +2630,6 @@ window.STARTUP_RADAR_DATA = {
         {
           "label": "EU-Startups",
           "url": "https://www.eu-startups.com/2026/09/combat-tested-in-ukraine-dod-solution-raises-e1-8-million-to-scale-ai-autonomy-for-unmanned-systems/"
-        }
-      ]
-    },
-    {
-      "id": "romania-s-kyndred-tech-eu",
-      "name": "Romania’s Kyndred",
-      "logoText": "RK",
-      "tone": "blue",
-      "website": "https://tech.eu/2026/09/29/romanias-kyndred-raises-eur500k-from-early-game-ventures-to-build-ai-companions/",
-      "description": "Romania’s Kyndred raises €500K from Early Game Ventures to build AI companions.",
-      "industry": "Gaming",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-29",
-      "fundingAmount": "€500K",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Tech.eu",
-          "url": "https://tech.eu/2026/09/29/romanias-kyndred-raises-eur500k-from-early-game-ventures-to-build-ai-companions/"
         }
       ]
     }
