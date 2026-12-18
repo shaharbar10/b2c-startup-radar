@@ -1,5 +1,5 @@
 window.STARTUP_RADAR_DATA = {
-  "lastUpdated": "2026-12-17T13:35:06.997Z",
+  "lastUpdated": "2026-12-18T13:07:52.138Z",
   "coverage": [
     "Scope changed to global B2C only: consumer apps, marketplaces, direct-to-consumer products, consumer health, consumer AI hardware, gaming, social, fintech, travel, and commerce experiences.",
     "Excluded by default: enterprise SaaS, infrastructure sold mainly to businesses, Series B or later rounds, public companies, and startups without a clear consumer-facing product.",
@@ -153,6 +153,68 @@ window.STARTUP_RADAR_DATA = {
     }
   ],
   "companies": [
+    {
+      "id": "sweden-s-xios-tech-eu",
+      "name": "Sweden’s XIOS",
+      "logoText": "SX",
+      "tone": "teal",
+      "website": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+      "description": "Sweden’s XIOS/3 raises €12M backing to make AI-generated apps easier to maintain.",
+      "industry": "Consumer startup",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-18",
+      "fundingAmount": "€12M",
+      "round": "Seed",
+      "roundKey": "seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Tech.eu",
+          "url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/"
+        }
+      ]
+    },
+    {
+      "id": "doctario-tech-eu",
+      "name": "Doctario",
+      "logoText": "D",
+      "tone": "coral",
+      "website": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/",
+      "description": "Doctario lands €915,000 pre-seed to automate private hospital billing.",
+      "industry": "Consumer health",
+      "location": "Global / source pending",
+      "fundingDate": "2026-12-16",
+      "fundingAmount": "€915",
+      "round": "Pre-seed",
+      "roundKey": "pre-seed",
+      "investors": [],
+      "employees": "Not public in source",
+      "status": "fresh",
+      "tags": [
+        "Auto-discovered",
+        "Needs review"
+      ],
+      "founders": [],
+      "hiring": {
+        "status": "none"
+      },
+      "sources": [
+        {
+          "label": "Tech.eu",
+          "url": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/"
+        }
+      ]
+    },
     {
       "id": "drip-club-inc42",
       "name": "Drip Club",
@@ -2568,68 +2630,6 @@ window.STARTUP_RADAR_DATA = {
         {
           "label": "Tech.eu",
           "url": "https://tech.eu/2026/09/30/berlin-based-restate-raises-20m/"
-        }
-      ]
-    },
-    {
-      "id": "edt-inc42",
-      "name": "EDT",
-      "logoText": "E",
-      "tone": "teal",
-      "website": "https://inc42.com/buzz/consumer-appliance-startup-edt-raises-2-4-mn-to-expand-product-portfolio/",
-      "description": "Consumer Appliance Startup EDT Raises $2.4 Mn To Expand Product Portfolio.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-30",
-      "fundingAmount": "$2.4 M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "Inc42",
-          "url": "https://inc42.com/buzz/consumer-appliance-startup-edt-raises-2-4-mn-to-expand-product-portfolio/"
-        }
-      ]
-    },
-    {
-      "id": "paris-based-rayon-eu-startups",
-      "name": "Paris-based Rayon",
-      "logoText": "PR",
-      "tone": "teal",
-      "website": "https://www.eu-startups.com/2026/09/paris-based-rayon-raises-e10-million-to-build-the-drawing-layer-for-interior-designs-ai-era/",
-      "description": "Paris-based Rayon raises €10 million to build the drawing layer for interior design’s AI era.",
-      "industry": "Consumer startup",
-      "location": "Global / source pending",
-      "fundingDate": "2026-09-29",
-      "fundingAmount": "€10 M",
-      "round": "Seed",
-      "roundKey": "seed",
-      "investors": [],
-      "employees": "Not public in source",
-      "status": "fresh",
-      "tags": [
-        "Auto-discovered",
-        "Needs review"
-      ],
-      "founders": [],
-      "hiring": {
-        "status": "none"
-      },
-      "sources": [
-        {
-          "label": "EU-Startups",
-          "url": "https://www.eu-startups.com/2026/09/paris-based-rayon-raises-e10-million-to-build-the-drawing-layer-for-interior-designs-ai-era/"
         }
       ]
     }
